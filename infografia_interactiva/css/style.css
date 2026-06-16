@@ -1,0 +1,557 @@
+/* ============================
+   TOKENS / VARIABLES
+============================ */
+
+:root {
+  /* Paleta */
+  --c-amarillo:  #e4c22d;
+  --c-verde:     #9ac45a;
+  --c-morado:    #8d79d7;
+  --c-rojo:      #d94444;
+  --c-azul:      #6771d7;
+  --c-negro:     #111111;
+  --c-crema:     #f4ead7;
+  --c-crema-alt: #d9d2ff;
+  --c-gris:      #bdbdbd;
+
+  /* Tipografía */
+  --f-display: 'Anton', sans-serif;
+  --f-body:    'Inter', sans-serif;
+
+  /* Espaciado base */
+  --bloque-padding: 80px;
+  --bloque-width:   1400px;
+
+  /* Transiciones */
+  --t-fast:   0.25s ease;
+  --t-base:   0.4s ease;
+  --t-slow:   0.8s ease;
+}
+
+
+/* ============================
+   RESET
+============================ */
+
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--f-body);
+  background: url("../01_RECURSOS/fondo_papel.png") repeat;
+  background-size: cover;
+  overflow-x: auto;
+  min-width: var(--bloque-width);
+  color: var(--c-negro);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+
+/* ============================
+   NAVEGACIÓN LATERAL
+============================ */
+
+.sidebar {
+  position: fixed;
+  right: 30px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.sidebar a {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--c-gris);
+  transition: transform var(--t-fast), background var(--t-fast);
+  outline-offset: 3px;
+}
+
+.sidebar a:hover,
+.sidebar a:focus-visible {
+  transform: scale(1.35);
+  background: var(--c-negro);
+}
+
+.sidebar a.active {
+  background: var(--c-negro);
+}
+
+
+/* ============================
+   ESTRUCTURA BASE
+============================ */
+
+.hero,
+.bloque {
+  width: var(--bloque-width);
+  min-height: 950px;
+  margin: auto;
+  padding: var(--bloque-padding);
+  position: relative;
+  overflow: hidden;
+}
+
+
+/* ============================
+   PORTADA
+============================ */
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-text {
+  width: 600px;
+  z-index: 3;
+}
+
+.titulo-amarillo {
+  display: inline-block;
+  background: var(--c-amarillo);
+  padding: 18px 40px;
+  border-radius: 20px;
+  font-family: var(--f-display);
+  font-size: 60px;
+}
+
+.hero h2 {
+  font-family: var(--f-display);
+  font-size: 80px;
+  line-height: 1;
+  margin-top: 20px;
+}
+
+.hero h1 {
+  font-family: var(--f-display);
+  font-size: 180px;
+  line-height: 0.85;
+}
+
+.amarillo-inferior {
+  display: inline-block;
+  background: var(--c-amarillo);
+  padding: 15px 30px;
+  font-family: var(--f-display);
+  font-size: 55px;
+  border-radius: 20px;
+}
+
+.subtitulo {
+  margin-top: 45px;
+  background: var(--c-morado);
+  color: white;
+  display: inline-block;
+  padding: 25px 30px;
+  border-radius: 15px;
+  font-size: 28px;
+  line-height: 1.4;
+}
+
+.hero-ilustracion {
+  position: relative;
+  width: 700px;
+  height: 700px;
+  will-change: transform; /* hint para parallax */
+}
+
+.mapa {
+  position: absolute;
+  right: 220px;
+  top: 70px;
+  width: 320px;
+  z-index: 3;
+  transition: transform var(--t-base);
+  will-change: transform;
+}
+
+.mapa:hover {
+  transform: translateY(-10px) scale(1.03);
+}
+
+.casa {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 720px;
+  will-change: transform;
+}
+
+
+/* ============================
+   TÍTULOS DE SECCIÓN
+============================ */
+
+.titulo-verde,
+.titulo-rojo,
+.titulo-azul,
+.titulo-amarillo-grande {
+  display: inline-block;
+  padding: 20px 40px;
+  border-radius: 20px;
+  font-family: var(--f-display);
+  font-size: 75px;
+  line-height: 1.05;
+}
+
+.titulo-verde         { background: var(--c-verde); }
+.titulo-rojo          { background: var(--c-rojo); color: white; }
+.titulo-azul          { background: var(--c-azul); color: white; }
+.titulo-amarillo-grande { background: var(--c-amarillo); }
+
+.titulo-morado {
+  font-family: var(--f-display);
+  font-size: 90px;
+}
+
+.texto {
+  font-size: 32px;
+  line-height: 1.6;
+  width: 850px;
+  margin-top: 50px;
+}
+
+
+/* ============================
+   PÁGINA 2 — DIAGRAMA
+============================ */
+
+.diagrama {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  margin-top: 90px;
+}
+
+.grupo { text-align: center; }
+
+.grupo h3 {
+  font-size: 35px;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.grupo img { width: 230px; }
+
+.flecha {
+  font-size: 90px;
+  font-weight: bold;
+  color: var(--c-negro);
+  user-select: none;
+}
+
+
+/* ============================
+   PÁGINA 3 — COMPARACIÓN
+============================ */
+
+.comparacion {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  margin-top: 80px;
+}
+
+.caja {
+  background: var(--c-crema);
+  width: 350px;
+  padding: 50px;
+  border-radius: 25px;
+  text-align: center;
+}
+
+/* Cifra grande — reemplaza h1 semánticamente */
+.cifra {
+  display: block;
+  font-size: 110px;
+  font-family: var(--f-display);
+  font-weight: normal; /* Anton no usa bold */
+  line-height: 1;
+  margin: 12px 0;
+}
+
+.morada { background: var(--c-crema-alt); }
+
+.vs {
+  font-size: 70px;
+  font-family: var(--f-display);
+  user-select: none;
+}
+
+
+/* ============================
+   PÁGINA 4 — PODIO
+============================ */
+
+.podio-box { display: flex; }
+
+.podio {
+  width: 700px;
+  margin-top: 70px;
+  transition: transform var(--t-base);
+  will-change: transform;
+}
+
+.podio:hover {
+  transform: translateY(-10px) scale(1.03);
+}
+
+
+/* ============================
+   PÁGINA 5 — TARJETÓN
+============================ */
+
+.tarjeton {
+  width: 900px;
+  margin-top: 70px;
+  cursor: pointer;
+  transition: transform var(--t-base);
+  will-change: transform;
+  border-radius: 8px;
+}
+
+.tarjeton:hover {
+  transform: rotate(-2deg) scale(1.05);
+}
+
+.tarjeton:focus-visible {
+  outline: 4px solid var(--c-azul);
+  outline-offset: 6px;
+}
+
+
+/* ============================
+   PÁGINA 6 — ACORDEÓN
+============================ */
+
+.acordeon {
+  width: 900px;
+  margin-top: 25px;
+}
+
+.acordeon button {
+  width: 100%;
+  padding: 30px;
+  border: none;
+  border-radius: 20px;
+  background: white;
+  font-size: 28px;
+  cursor: pointer;
+  font-weight: 700;
+  text-align: left;
+  font-family: var(--f-body);
+  transition: background var(--t-fast), box-shadow var(--t-fast);
+}
+
+.acordeon button:hover,
+.acordeon button:focus-visible {
+  background: #f5f5f5;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  outline: none;
+}
+
+.acordeon button[aria-expanded="true"] {
+  border-radius: 20px 20px 0 0;
+}
+
+.contenido {
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 30px;
+  background: white;
+  border-radius: 0 0 20px 20px;
+  font-size: 24px;
+  line-height: 1.5;
+  transition: max-height var(--t-base), padding var(--t-base);
+}
+
+.contenido.mostrar {
+  max-height: 200px;
+  padding: 25px 30px 30px;
+}
+
+
+/* ============================
+   TIMELINE
+============================ */
+
+.timeline {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  margin-top: 90px;
+  list-style: none;
+}
+
+.evento {
+  padding: 25px;
+  border-radius: 20px;
+  cursor: default;
+  transition: transform var(--t-fast), background var(--t-fast), box-shadow var(--t-fast);
+}
+
+.evento:hover,
+.evento:focus-visible {
+  transform: translateY(-15px);
+  background: white;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+  outline: none;
+}
+
+.evento span {
+  display: block;
+  font-family: var(--f-display);
+  font-size: 50px;
+}
+
+.evento p {
+  margin-top: 10px;
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.evento em {
+  font-size: 15px;
+  opacity: 0.65;
+}
+
+
+/* ============================
+   FINAL
+============================ */
+
+.final {
+  text-align: center;
+}
+
+.final h2 {
+  font-family: var(--f-display);
+  font-size: 120px;
+  line-height: 1;
+}
+
+.final h2 span {
+  display: inline-block;
+  background: var(--c-rojo);
+  color: white;
+  padding: 15px 40px;
+  border-radius: 20px;
+}
+
+.final > p {
+  font-size: 32px;
+  margin-top: 30px;
+}
+
+/* Zona de arrastre */
+.zona-voto {
+  position: relative;
+  width: 900px;
+  height: 500px;
+  margin: 60px auto 0;
+}
+
+.voto {
+  position: absolute;
+  left: 80px;
+  top: 60px;
+  width: 350px;
+  cursor: grab;
+  z-index: 10;
+  user-select: none;
+  will-change: transform;
+  transition: filter var(--t-fast);
+}
+
+.voto:active { cursor: grabbing; }
+
+.voto.sobre-urna {
+  filter: drop-shadow(0 0 20px var(--c-amarillo));
+}
+
+.urna {
+  position: absolute;
+  right: 80px;
+  bottom: 50px;
+  width: 220px;
+  height: 220px;
+  background: var(--c-negro);
+  border-radius: 25px;
+  transition: background var(--t-base), transform var(--t-base);
+}
+
+.ranura {
+  position: absolute;
+  top: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 110px;
+  height: 15px;
+  background: white;
+  border-radius: 20px;
+}
+
+.urna.activa {
+  background: var(--c-amarillo);
+  transform: scale(1.1);
+}
+
+.mensaje-final {
+  min-height: 80px;
+  margin-top: 50px;
+  font-family: var(--f-display);
+  font-size: 55px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.mensaje-final.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* ============================
+   ANIMACIONES DE ENTRADA
+============================ */
+
+.fade {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity var(--t-slow), transform var(--t-slow);
+  will-change: opacity, transform;
+}
+
+.fade.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Respeto a preferencias de movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  html { scroll-behavior: auto; }
+}

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¿Cómo funciona la Segunda Vuelta en Colombia?</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- NAVEGACIÓN -->
+  <nav class="sidebar" aria-label="Navegación de secciones">
+    <a href="#inicio"   class="active" aria-label="Inicio"></a>
+    <a href="#quees"    aria-label="¿Qué es?"></a>
+    <a href="#porque"   aria-label="¿Por qué existe?"></a>
+    <a href="#quienes"  aria-label="¿Quiénes pasan?"></a>
+    <a href="#votacion" aria-label="¿Cómo es la votación?"></a>
+    <a href="#datos"    aria-label="Datos importantes"></a>
+    <a href="#historia" aria-label="Historia"></a>
+    <a href="#final"    aria-label="Tu voto"></a>
+  </nav>
+
+
+  <!-- PORTADA -->
+  <section class="hero fade" id="inicio" aria-label="Portada">
+
+    <div class="hero-text">
+      <div class="titulo-amarillo">¿CÓMO</div>
+      <h2>FUNCIONA LA</h2>
+      <h1>SEGUNDA<br>VUELTA</h1>
+      <div class="amarillo-inferior">EN COLOMBIA?</div>
+      <p class="subtitulo">Lo que necesitas saber<br>antes de votar</p>
+    </div>
+
+    <div class="hero-ilustracion" aria-hidden="true">
+      <img src="01_RECURSOS/mapa_col.png"    class="mapa" alt="">
+      <img src="01_RECURSOS/casa_narino.png" class="casa" alt="">
+    </div>
+
+  </section>
+
+
+  <!-- QUÉ ES -->
+  <section class="bloque fade" id="quees">
+
+    <h2 class="titulo-verde">¿QUÉ ES LA SEGUNDA VUELTA?</h2>
+
+    <p class="texto">
+      La segunda vuelta electoral (también llamada balotaje)
+      es un mecanismo de votación que se realiza cuando,
+      en una primera elección, ningún candidato supera
+      el 50% de los votos.
+    </p>
+
+    <div class="diagrama" aria-label="Diagrama: primera vuelta lleva a segunda vuelta">
+
+      <div class="grupo">
+        <h3>Primera<br>Vuelta</h3>
+        <img src="01_RECURSOS/Group_2.png" alt="Múltiples candidatos en primera vuelta">
+      </div>
+
+      <div class="flecha" aria-hidden="true">→</div>
+
+      <div class="grupo">
+        <h3>Segunda<br>Vuelta</h3>
+        <img src="01_RECURSOS/Group_3.png" alt="Dos candidatos en segunda vuelta">
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- POR QUÉ -->
+  <section class="bloque fade" id="porque">
+
+    <h2 class="titulo-morado">¿POR QUÉ EXISTE?</h2>
+
+    <p class="texto">
+      Garantiza que el presidente sea elegido con mayoría
+      de votos y mayor legitimidad democrática.
+    </p>
+
+    <div class="comparacion">
+
+      <div class="caja">
+        <p>sin segunda vuelta</p>
+        <strong class="cifra">40%</strong>
+        <span>puede ganar</span>
+      </div>
+
+      <div class="vs" aria-hidden="true">VS</div>
+
+      <div class="caja morada">
+        <p>con segunda vuelta</p>
+        <strong class="cifra">&gt;50%</strong>
+        <span>gana quien tenga más votos</span>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- QUIÉNES -->
+  <section class="bloque fade" id="quienes">
+
+    <h2 class="titulo-rojo">¿QUIÉNES PASAN A<br>SEGUNDA VUELTA?</h2>
+
+    <p class="texto">
+      Son los dos candidatos con mayor votación
+      en la primera ronda.
+    </p>
+
+    <div class="podio-box">
+      <img src="01_RECURSOS/podio.png" class="podio" alt="Podio con los dos candidatos finalistas">
+    </div>
+
+  </section>
+
+
+  <!-- CÓMO VOTAR -->
+  <section class="bloque fade" id="votacion">
+
+    <h2 class="titulo-azul">¿CÓMO ES LA VOTACIÓN?</h2>
+
+    <p class="texto">
+      El proceso es el mismo: eliges un candidato en el tarjetón.
+      Gana quien tenga más votos.
+    </p>
+
+    <img
+      src="01_RECURSOS/imagen_14.png"
+      class="tarjeton"
+      alt="Tarjetón de votación"
+      role="button"
+      tabindex="0"
+      aria-label="Tarjetón interactivo — haz clic para explorar"
+    >
+
+  </section>
+
+
+  <!-- DATOS -->
+  <section class="bloque fade" id="datos">
+
+    <h2 class="titulo-amarillo-grande">DATOS IMPORTANTES</h2>
+
+    <div class="acordeon">
+      <button aria-expanded="false" aria-controls="ac1">📅 ¿Cuándo se realiza?</button>
+      <div class="contenido" id="ac1" role="region">
+        Entre 2 y 4 semanas después de la primera vuelta.
+      </div>
+    </div>
+
+    <div class="acordeon">
+      <button aria-expanded="false" aria-controls="ac2">👥 ¿Quiénes participan?</button>
+      <div class="contenido" id="ac2" role="region">
+        Participan todos los ciudadanos habilitados para votar.
+      </div>
+    </div>
+
+    <div class="acordeon">
+      <button aria-expanded="false" aria-controls="ac3">🗳 ¿Es obligatorio votar?</button>
+      <div class="contenido" id="ac3" role="region">
+        No es obligatorio votar, pero tu decisión sí cuenta.
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- HISTORIA -->
+  <section class="bloque fade" id="historia">
+
+    <h2 class="titulo-azul">SEGUNDA VUELTA EN COLOMBIA</h2>
+
+    <p class="texto">
+      Desde 1991 este mecanismo ha definido
+      varias elecciones presidenciales.
+    </p>
+
+    <ol class="timeline" aria-label="Presidentes elegidos en segunda vuelta">
+
+      <li class="evento" tabindex="0">
+        <span>1994</span>
+        <p>Ernesto Samper</p>
+      </li>
+
+      <li class="evento" tabindex="0">
+        <span>2002</span>
+        <p>Álvaro Uribe<br><em>ganó en primera vuelta</em></p>
+      </li>
+
+      <li class="evento" tabindex="0">
+        <span>2010</span>
+        <p>Juan Manuel Santos</p>
+      </li>
+
+      <li class="evento" tabindex="0">
+        <span>2018</span>
+        <p>Iván Duque</p>
+      </li>
+
+      <li class="evento" tabindex="0">
+        <span>2022</span>
+        <p>Gustavo Petro</p>
+      </li>
+
+    </ol>
+
+  </section>
+
+
+  <!-- FINAL -->
+  <section class="bloque final fade" id="final">
+
+    <h2>TU VOTO <span>DECIDE</span></h2>
+
+    <p>Participar es construir el país que queremos.</p>
+
+    <div
+      class="zona-voto"
+      role="application"
+      aria-label="Arrastra el voto a la urna para participar"
+    >
+      <img
+        src="01_RECURSOS/mano_voto.png"
+        id="voto"
+        class="voto"
+        alt="Voto"
+        draggable="false"
+        aria-grabbed="false"
+      >
+
+      <div id="urna" class="urna" aria-label="Urna electoral">
+        <div class="ranura" aria-hidden="true"></div>
+      </div>
+    </div>
+
+    <p id="mensajeFinal" class="mensaje-final" aria-live="polite" aria-atomic="true"></p>
+
+  </section>
+
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
